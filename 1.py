@@ -1,2 +1,21 @@
-Python 3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)] on win32
-Type "help", "copyright", "credits" or "license()" for more information.
+text = input("문장을 입력하세요: ")
+
+positive_words = ["좋다", "행복", "최고", "재밌다", "사랑"]
+negative_words = ["싫다", "별로", "최악", "짜증", "슬프다"]
+
+score = 0
+
+for word in positive_words:
+    if word in text:
+        score += 1
+
+for word in negative_words:
+    if word in text:
+        score -= 1
+
+if score > 0:
+    print("긍정적인 문장입니다.")
+elif score < 0:
+    print("부정적인 문장입니다.")
+else:
+    print("중립적인 문장입니다.")
